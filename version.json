@@ -1,5 +1,5 @@
 {
   "version": "1.0.0",
-  "url": "https://github.com/zunaiyed-07/nimo-firmware/releases/download/v1.1.0/nimo_v1.1.0.bin",
-  "notes": "Added One-Click Cloud OTA update & improvements"
+  "url": "https://github.com/zunaiyed-07/nimo-firmware/releases/download/v1.0.0/nimo_firmware_v1.0.0.bin",
+  "notes": "Initial NIMO Firmware v1.0.0 with Cloud OTA support"
 }
